@@ -4,6 +4,8 @@ skiptracer would be nothing without contributors. Here's a list of people who ha
 
 [subinacls](https://github.com/subinacls) - proxies/plugins/problem solver
 
-zodiac - converting to pep8 standards and python3
+zodiac - converting code to pep8 standards and python3
 
 [stumbles](https://github.com/imstumbles) - plugins design
+
+[0daysimpson](https://github.com/0daysimpson) - KnowEm plugin and ideas
