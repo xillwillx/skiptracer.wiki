@@ -1,15 +1,18 @@
-**skiptracer** has been tested on Kali and OSX, although using the latter it is recommend you use [pipenv](https://docs.pipenv.org/) to setup a virtual environment for the project.
+**Skiptracer** has been tested on Kali and OSX.
 
-**skiptracer** needs to be git cloned first, from the console type:
+# Installation on **Kali**
+----
+ Clone **Skiptracer** from Github:
 
 `git clone https://github.com/xillwillx/skiptracer.git`
-
-once cloned cd into the directory
-
 `cd skiptracer`
 
-**skiptracer** relies on some Python libraries that can be easily installed using pip
+Install dependencies:
 
 `sudo pip install -r requirements.txt` 
 
-Once libraries are finished installing, you are now ready to use **skiptracer**.
+# Installation on **OSX**
+----
+**COMING SOON**
+
+Now head over to the [Usage](https://github.com/xillwillx/skiptracer/wiki/usage) page to get started using **Skiptracer**.
