@@ -1,4 +1,7 @@
-skiptracer would be nothing without contributors. Here's a list of people who have helped create this framework.
+**Skiptracer** would be nothing without the contributors that helped make it possible. 
+
+Special thanks to the following: 
+----
 
 [xillwillx](https://github.com/xillwillx) - project lead, initial concept/code
 
