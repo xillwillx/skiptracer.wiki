@@ -14,5 +14,5 @@ Install dependencies:
 # Installation on **OSX**
 
 **COMING SOON**
-
+----
 Now head over to the [Usage](https://github.com/xillwillx/skiptracer/wiki/usage) page to get started using **Skiptracer**.
