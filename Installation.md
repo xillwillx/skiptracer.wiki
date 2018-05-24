@@ -3,10 +3,10 @@
 # Installation on **Kali**
 
  Clone **Skiptracer** from Github:
-
-`git clone https://github.com/xillwillx/skiptracer.git`
-`cd skiptracer`
-
+````
+git clone https://github.com/xillwillx/skiptracer.git skiptracer
+cd skiptracer
+````
 Install dependencies:
 
 `sudo pip install -r requirements.txt` 
