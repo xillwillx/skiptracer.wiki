@@ -10,7 +10,7 @@
 			      ▀ ▀ ▀ ▀   ▀ ▀▀▀▀ ▀▀▀ 
 			        https://illmob.org 
 
-# **Welcome to Skiptracer**
+# **skiptracer - OSINT scraping framework**
 
 Initial attack vectors for recon usually involve utilizing pay-for-data/API (Recon-NG), or paying to utilize transforms (Maltego) to get data mining results. **Skiptracer** utilizes some basic python webscraping (BeautifulSoup) of PII paywall sites to compile passive information on a target on a ramen noodle budget. 
 
