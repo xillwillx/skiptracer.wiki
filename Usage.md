@@ -30,7 +30,7 @@ You will then be asked for your search string, enter a username and hit enter, s
 
 You will then be asked for your search string, enter a license plate and hit enter, skiptracer will return all relevant information it can gather from the plugins. i.e. VIN,Year,Make,Model,Trim,Style,Plant etc..
 
-* **Example 5:** Domain lookup, type:
+* **Example 6:** Domain lookup, type:
      
 `python skiptracer.py`
 
