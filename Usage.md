@@ -24,13 +24,13 @@ You will then be asked for your search string, enter a first name and last name 
 
 You will then be asked for your search string, enter a username and hit enter, skiptracer will return all relevant information, i.e. online user accounts associated with that username etc...
 
-* **Example 5: **license plate lookup, type:
+* **Example 5: ** license plate lookup, type:
      
 `python skiptracer.py`
 
 You will then be asked for your search string, enter a license plate and hit enter, skiptracer will return all relevant information it can gather from the plugins. i.e. VIN,Year,Make,Model,Trim,Style,Plant etc..
 
-* **Example 5: **Domain lookup, type:
+* **Example 5: ** Domain lookup, type:
      
 `python skiptracer.py`
 
