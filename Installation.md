@@ -34,5 +34,16 @@ pipenv shell
 ````
 From this new pipenv virtual environment, you can run Skiptracer with all necessary dependencies. 
 
+
+### Dockerized Environment
+
+You may run this application in a dockerized environment using the command:
+
+```bash
+docker-compose run --rm skiptracer
+```
+
+Note: the `--rm` flag will remove the container after execution.
+
 ----
 Now head over to the [Usage](https://github.com/xillwillx/skiptracer/wiki/usage) page to get started using **Skiptracer**.
