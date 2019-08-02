@@ -10,7 +10,7 @@ Special thanks to the following:
 zodiac, sietekk, rpigu-i - converting code to pep8 standards and python3
 
 
-Past contributors:
+### Past contributors:
  
 [stumbles](https://github.com/imstumbles) - original plugin design
 
