@@ -7,7 +7,7 @@ Special thanks to the following:
 
 [subinacls](https://github.com/subinacls) - proxies/plugins/problem solver
 
-zodiac, sietekk, rpigu-i - converting code to pep8 standards and python3
+sietekk, rpigu-i - converting code to pep8 standards and python3
 
 
 ### Past contributors:
